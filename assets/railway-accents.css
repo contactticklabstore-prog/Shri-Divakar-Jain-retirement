@@ -65,3 +65,20 @@ body.layout-antenna .an-end:lang(hi) .an-end-town::before {
   letter-spacing: 0;
   text-transform: none;
 }
+
+
+/* Keep the model legible at phone width; the plate sits on the cabinet rail. */
+body.layout-antenna .op-antenna::after,
+body.layout-antenna .an-box::after { left: 50%; width: 25%; }
+body.layout-antenna .op-antenna::before,
+body.layout-antenna .an-box::before {
+  content: "";
+  position: absolute;
+  z-index: 4;
+  left: 44.5%;
+  top: 65.15%;
+  width: 14%;
+  aspect-ratio: 160 / 30;
+  background: url("./railway-plaque.svg") center / contain no-repeat;
+  pointer-events: none;
+}
