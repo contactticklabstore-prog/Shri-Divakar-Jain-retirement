@@ -1,0 +1,35 @@
+/* Quiet railway details for the retirement card's paper sections. */
+body.layout-antenna #date .h::before,
+body.layout-antenna #story .h::before {
+  content: "";
+  display: block;
+  margin: 0 auto 3px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  opacity: .72;
+}
+body.layout-antenna #date .h::before {
+  width: 24px;
+  height: 24px;
+  background-image: url("./railway-clock.svg");
+}
+body.layout-antenna #story .h::before {
+  width: 42px;
+  height: 26px;
+  background-image: url("./railway-engine.svg");
+}
+body.layout-antenna #story::after {
+  content: "";
+  display: block;
+  width: 130px;
+  height: 16px;
+  margin: 24px auto 0;
+  background: url("./railway-track.svg") center / contain no-repeat;
+  opacity: .48;
+}
+body.layout-antenna #story .story-line li::before {
+  border-radius: 50%;
+  rotate: none;
+  box-shadow: inset 0 0 0 2px var(--paper);
+}
