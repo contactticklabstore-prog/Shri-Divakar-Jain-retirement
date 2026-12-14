@@ -1,0 +1,103 @@
+{
+  "layout": "antenna",
+  "id": "antenna",
+  "name": "Antenna",
+  "line": "Your save-the-date on the family's old television. One tap and the set switches on: the news says the rishta is pakka, the weather is shaadi wala, and the scorecard counts the days.",
+  "story": "Every family remembers the evenings round the television: the colour bars, the news at nine, the cricket, the songs on a Friday. Antenna puts your save-the-date on that set, in a painted 90s living room with a crochet cover on the TV. One tap and it switches on, and every channel is about you.",
+  "palette": {
+    "ink": "#2B2118",
+    "paper": "#F3E6CC",
+    "accent": "#C8402B",
+    "accent2": "#2F7F86",
+    "gold": "#C9952E",
+    "night": "#1B1410"
+  },
+  "fonts": {
+    "script": "Pacifico",
+    "serif": "Mukta",
+    "deva": "Rozha One",
+    "display": "Bungee"
+  },
+  "moods": {
+    "engagement": {
+      "accent": "#C8402B",
+      "paper": "#F3E6CC"
+    },
+    "roka": {
+      "accent": "#2F7F86",
+      "paper": "#F1E7D0"
+    },
+    "wedding": {
+      "accent": "#C8402B",
+      "paper": "#F3E6CC"
+    }
+  },
+  "words": {
+    "rsvpT": {
+      "en": "Call now: will you come?",
+      "hi": "अभी बताइए: आप आएँगे?"
+    }
+  },
+  "opening": {
+    "type": "antenna",
+    "focus": [
+      0.18,
+      0.1,
+      0.82,
+      0.9
+    ],
+    "screen": {
+      "left": 0.2813,
+      "top": 0.4171,
+      "right": 0.6513,
+      "bottom": 0.5986
+    },
+    "bpm": 99.83,
+    "lead": 0.547,
+    "seconds": 38,
+    "showsDate": true,
+    "track": "music/nineties-daybreak.mp3",
+    "sfx": {
+      "on": "sfx-on.mp3",
+      "change": "sfx-change.mp3"
+    },
+    "musicNote": "Nineties daybreak (ElevenLabs Music v2.5, 11 Nov 2026, antenna/music/README.md): 99.83 BPM, its first beat 0.547 s in. The knob's sounds are made in code with ffmpeg (antenna/music/README.md) and played over it.",
+    "hint": {
+      "en": "Tap the TV to switch it on",
+      "hi": "टीवी चालू करने के लिए छुएँ"
+    },
+    "aspect": "1024 / 1536",
+    "edge": {
+      "top": "#acbd9d",
+      "bottom": "#b89d76"
+    }
+  },
+  "art": {
+    "closed": "closed.webp",
+    "paper": "paper.webp",
+    "frame": "frame.webp",
+    "divider": "divider.webp",
+    "corner": "corner.webp",
+    "motif": "motif.webp",
+    "frameZone": {
+      "left": 0.11,
+      "top": 0.12,
+      "right": 0.89,
+      "bottom": 0.87
+    },
+    "heroCouple": null,
+    "cardHero": {
+      "file": "venue.webp",
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    "fn": {
+      "roka": "fn-roka.webp",
+      "engagement": "fn-engagement.webp"
+    },
+    "venue": "venue.webp",
+    "scenes": {}
+  }
+}
