@@ -82,3 +82,22 @@ body.layout-antenna .an-box::before {
   background: url("./railway-plaque.svg") center / contain no-repeat;
   pointer-events: none;
 }
+
+
+/* Steam-engine card during the Antenna channel changes. */
+.an-rail-loader { position:absolute; inset:0; z-index:2; display:grid; align-content:center; justify-items:center; gap:1.5cqh; overflow:hidden; background:radial-gradient(ellipse at 50% 42%,#315b67,#142e3a 74%); opacity:0; transition:opacity 130ms ease; pointer-events:none; }
+.an-rail-loader.on { opacity:1; }
+.an-rail-loader svg { display:block; width:72cqw; height:auto; overflow:visible; }
+.an-rail-caption { color:#f3d796; font:600 5.5cqw/1.2 var(--serif); letter-spacing:.08em; text-transform:uppercase; text-shadow:0 1px 3px #102832; white-space:nowrap; }
+.an-rail-caption[lang="hi"] { font-family:var(--deva); letter-spacing:0; text-transform:none; }
+.an-rail-loader[data-lang="hi"] .an-rail-caption[lang="en"], .an-rail-loader[data-lang="en"] .an-rail-caption[lang="hi"] { display:none; }
+.an-steam-body { animation:an-steam-bounce 480ms ease-in-out infinite; transform-origin:center bottom; }
+.an-steam-chimney { animation:an-chimney-hop 360ms ease-in-out infinite; transform-box:fill-box; transform-origin:center bottom; }
+.an-steam-puffs .puff { opacity:0; animation:an-smoke-rise 850ms ease-out infinite; }
+.an-steam-puffs .p2 { animation-delay:220ms; } .an-steam-puffs .p3 { animation-delay:440ms; }
+.an-rail-dots { animation:an-dots 600ms steps(2,end) infinite; }
+@keyframes an-steam-bounce { 50% { transform:translateY(-2px); } }
+@keyframes an-chimney-hop { 45% { transform:translateY(-8px); } }
+@keyframes an-smoke-rise { 0% { opacity:0; transform:translate(0,5px) scale(.45); } 25% { opacity:.8; } 100% { opacity:0; transform:translate(-9px,-28px) scale(1.45); } }
+@keyframes an-dots { 50% { opacity:.35; } }
+@media (prefers-reduced-motion:reduce) { .an-steam-body,.an-steam-chimney,.an-steam-puffs .puff,.an-rail-dots { animation:none; } }
