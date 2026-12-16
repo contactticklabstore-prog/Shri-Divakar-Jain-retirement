@@ -261,6 +261,7 @@
 
   // What the die carries: { motif } or { text: [a, b], amp, font }. Absent means the pair.
   function sealDie(choice, couple, initials, theme) {
+    if (theme.opening?.retirementSeal) return { text: ["D", "J"], font: theme.fonts?.script || "Georgia" };
     const c = choice || {};
     if (c.kind === "motif" && SEAL_MOTIFS.includes(c.motif)) return { motif: c.motif };
     const f = theme.fonts || {};
