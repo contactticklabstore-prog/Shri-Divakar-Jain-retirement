@@ -49,9 +49,9 @@
     box.style.setProperty("--cx", `${cx * 100}%`);
     box.style.setProperty("--cy", `${cy * 100}%`);
     const inside = el("div", "op-inside", box);
-    if (theme.art?.open) inside.style.backgroundImage = `url(${base + theme.art.open})`;
+    if (o.open || theme.art?.open) inside.style.backgroundImage = `url(${base + (o.open || theme.art.open)})`;
     el("i", "op-light", inside);
-    const closed = base + theme.art.closed;
+    const closed = base + (o.closed || theme.art.closed);
     // An envelope lying on a desk (opening.envelope is its box) rather than filling the frame. The
     // closed painting stays whole underneath; the V flap folds back over the hinge (seen from above,
     // its face shrinks to the hinge and its paper back unfolds beyond it), a card drawn in code
@@ -126,7 +126,7 @@
 
     // The couple's seal (data.seal): their initials set in the invite's fonts, or a motif.
     const die = sealDie(sealChoice, couple, initials, theme);
-    const sealSrc = theme.art?.seal ? base + theme.art.seal : null;
+    const sealSrc = o.seal || theme.art?.seal ? base + (o.seal || theme.art.seal) : null;
     if (sealSrc) {
       load(sealSrc).then((img) => pressSeal(sealCanvas, img, die, o.sealFace, o)).catch(() => drawPlainSeal(sealCanvas, die, o));
     } else drawPlainSeal(sealCanvas, die, o);
